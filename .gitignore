@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# PCSP Ca Tam temporary & backup files
+pcsp_tmp/
+*.bak.html
